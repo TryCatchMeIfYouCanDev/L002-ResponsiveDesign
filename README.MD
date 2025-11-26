@@ -177,12 +177,12 @@ Each character in a font corresponds to a Unicode code such as `U+0041` for the 
 This concept is essential when assigning characters to icons in custom icon fonts.
 
 **Useful Links**
-https://simplecss.eu/pxtoems.html
-https://www.fontsquirrel.com/
-https://fontello.com/
-https://fontawesome.com/
-https://iconly.pro/
-https://icomoon.io/
-https://cssgradient.io/
-https://www.colorzilla.com/gradient-editor/
-https://mycolor.space/gradient
+- https://simplecss.eu/pxtoems.html
+- https://www.fontsquirrel.com/
+- https://fontello.com/
+- https://fontawesome.com/
+- https://iconly.pro/
+- https://icomoon.io/
+- https://cssgradient.io/
+- https://www.colorzilla.com/gradient-editor/
+- https://mycolor.space/gradient
