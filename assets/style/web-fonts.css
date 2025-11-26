@@ -1,0 +1,27 @@
+@font-face {
+    font-family: "Kash";
+    src: url(fonts/kaushanscript/kaushanscript-regular-webfont.woff2),
+        url(fonts/kaushanscript/kaushanscript-regular-webfont.woff),
+        url(fonts/kaushanscript/KaushanScript-Regular.otf);
+}
+
+@font-face {
+    font-family: "Brush";
+    src: url(fonts/alexbrush/alexbrush-regular-webfont.woff2),
+        url(fonts/alexbrush/alexbrush-regular-webfont.woff),
+        url(fonts/alexbrush/AlexBrush-Regular.ttf);
+}
+
+h1, h2 {
+    font-family: "Kash", 'Courier New', Courier, monospace;
+}
+
+p {
+    font-family: "Brush", 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 1.5rem;
+}
+
+footer p {
+    font-family: "monospace";
+    font-size: 1rem;
+}

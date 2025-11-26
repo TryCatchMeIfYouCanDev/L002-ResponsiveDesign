@@ -1,0 +1,31 @@
+# =============================
+# System files
+# =============================
+.DS_Store           # macOS system file
+Thumbs.db           # Windows system file
+
+# =============================
+# Editor folders
+# =============================
+.vscode/            # Visual Studio Code settings folder
+.idea/              # IntelliJ / WebStorm / PhpStorm settings folder
+
+# =============================
+# Node / build tools
+# =============================
+node_modules/       # NPM packages folder
+dist/               # Build output folder
+build/              # Alternative build folder
+
+# =============================
+# Temporary or log files
+# =============================
+*.log               # Log files
+*.tmp               # Temporary files
+*.swp               # Editor swap files
+*~                  # Editor backup files
+
+# =============================
+# Specific overrides
+# =============================
+!important.js       # This file should not be ignored, even if other patterns would match it
